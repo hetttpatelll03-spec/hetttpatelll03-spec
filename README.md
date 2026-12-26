@@ -10,7 +10,7 @@ CS student at Rutgers University – New Brunswick, building software with an op
 
 - 🎓 Pursuing a **B.S. in Computer Science** at Rutgers University – New Brunswick (expected May 2028)
 - 📦 **Process Guide** in Amazon's DDU Dispatch operation, promoted from Sortation Associate, with over 3 years of real-time sortation and dispatch decisions on the floor
-- 💻 Interested in software roles where operations experience is an asset — logistics tech, backend systems, developer tools
+- 💻 Looking for internships in software engineering, AI or data science. My operations experience is a plus for logistics tech
 - 🌱 Currently sharpening my Java and Python fundamentals through project-based practice
 
 ### What I'm building
